@@ -1,6 +1,6 @@
 ## Hi, I'm Thomas 👋
  
-Psychology undergraduate (B.Sc.), self-teaching the methods used in cognitive neuroscience. What drives me: understanding what happens in the brain while we learn, memorize, and sleep.
+Psychology undergraduate, self-teaching the methods used in cognitive neuroscience. What drives me: understanding what happens in the brain while we learn, memorize, and sleep.
  
 ## What I'm learning
  
